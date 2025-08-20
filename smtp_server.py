@@ -7,7 +7,7 @@ class CustomSMTPHandler:
         """Handles the initial connection."""
         print(f"Connection attempt from {session.peer[0]}:{session.peer[1]}")
         print(f"Session ID: {session.id}")
-        return '220 Welcome to Python SMTP Server'
+        return '220 Welcome to Pigeon'
 
     async def handle_MAIL(self, server, session, envelope, address, mail_options):
         """Handles the MAIL FROM command."""
