@@ -1,0 +1,22 @@
+# Virtual Environment
+# This is the folder created by 'python -m venv venv'
+venv/
+__pycache__/
+
+# Python bytecode and compiled files
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# IDE / Editor specific files
+.idea/
+.vscode/
+
+# macOS specific files
+.DS_Store
